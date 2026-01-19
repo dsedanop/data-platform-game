@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+warehouse/duckdb/*.duckdb
+transformations/dbt/target/
+transformations/dbt/dbt_packages/
+transformations/dbt/logs/
